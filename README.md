@@ -36,7 +36,7 @@ I enjoy building things, experimenting with new technologies, and understanding 
 **Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,ts,rust&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,ts,rust,html,css&theme=dark" />
 </p>
 
 **Tools & Technologies**
@@ -76,5 +76,3 @@ I enjoy building things, experimenting with new technologies, and understanding 
 > Cybersecurity
 > Software Engineering
 > Exploring new technologies
-```
-
