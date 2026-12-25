@@ -5,270 +5,43 @@
 \<h1 align="center">Hi, I'm Ephemeral.\</h1>
 
 \<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Self-taught+Developer;Python+Developer;Cybersecurity+Enthusiast;ML%2FLLM+Engineer;Always+Learning+and+Building](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=16\&duration=3000\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=500\&lines=Self-taught+Developer;Python+Developer;Cybersecurity+Enthusiast;ML%2FLLM+Engineer;Always+Learning+and+Building)" />
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=ML+Engineer;Cybersecurity+Researcher;Self-taught+Developer;Always+learning+and+building](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=16\&duration=3000\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=500\&lines=ML+Engineer;Cybersecurity+Researcher;Self-taught+Developer;Always+learning+and+building)" />
 \</p>
 
 \<p align="center">
 &#x20; \<a href="[https://github.com/EphemeralOWO](https://github.com/EphemeralOWO)">
 &#x20;   \<img src="[https://img.shields.io/badge/GitHub-EphemeralOWO-181818?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-EphemeralOWO-181818?style=flat-square\&logo=github\&logoColor=white)" />
 &#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Main%20Language-Python-181818?style=flat-square&logo=python&logoColor=3776AB](https://img.shields.io/badge/Main%20Language-Python-181818?style=flat-square\&logo=python\&logoColor=3776AB)" />
-&#x20; \<img src="[https://img.shields.io/badge/Focus-Cybersecurity-181818?style=flat-square&logo=kalilinux&logoColor=white](https://img.shields.io/badge/Focus-Cybersecurity-181818?style=flat-square\&logo=kalilinux\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Field-ML%20%2F%20LLM-181818?style=flat-square&logo=pytorch&logoColor=EE4C2C](https://img.shields.io/badge/Field-ML%20%2F%20LLM-181818?style=flat-square\&logo=pytorch\&logoColor=EE4C2C)" />
+&#x20; \<img src="[https://img.shields.io/badge/Focus-Machine%20Learning-181818?style=flat-square&logo=python&logoColor=3776AB](https://img.shields.io/badge/Focus-Machine%20Learning-181818?style=flat-square\&logo=python\&logoColor=3776AB)" />
+&#x20; \<img src="[https://img.shields.io/badge/Field-Cybersecurity-181818?style=flat-square&logo=kalilinux&logoColor=white](https://img.shields.io/badge/Field-Cybersecurity-181818?style=flat-square\&logo=kalilinux\&logoColor=white)" />
 \</p>
 
 ---
 
 ### About Me
 
-I'm a self-taught developer interested in building software, understanding systems, and exploring the technologies behind modern AI.
+I'm a self-taught engineer interested in Machine Learning, Cybersecurity, and Software Engineering.
 
-- Python Developer.
-- Exploring Cybersecurity and Security Research.
-- Learning Machine Learning and Deep Learning.
-- Interested in LLMs, Neural Networks and AI Agents.
-- Studying Computer Science and Software Engineering.
-- Always experimenting, building and learning.
+I enjoy building projects, exploring new technologies, and understanding how things work under the hood.
+
+- Focused on Machine Learning and Deep Learning.
+- Exploring Neural Networks and Artificial Intelligence.
+- Interested in Cybersecurity and Security Research.
+- Learning by building and experimenting.
+- Always looking for something new to understand.
 
 ---
 
 ### Tech Stack
 
-| Category               | Technologies  |
-| :--------------------- | :------------ |
-| **Main Language**      |               |
-| **Currently Learning** | &#x20; &#x20; |
-| **Tools**              | &#x20;&#x20;  |
+**Main Stack**
 
----
+\<p>   \<img src="[https://skillicons.dev/icons?i=python,pytorch,linux,git,vscode&theme=dark](https://skillicons.dev/icons?i=python,pytorch,linux,git,vscode\&theme=dark)" /> \</p>
 
-### Learning Roadmap
+**Currently Learning**
 
-A long-term roadmap covering Computer Science, Software Engineering, AI/ML, Cybersecurity, and Full-Stack Development.
-
-\<details>
-\<summary>\<b>🟢 P1 — Essential Foundations\</b>\</summary>
-
-**Computer Science & Programming**
-
-- Algorithms and Data Structures
-- OOP and Functional Programming
-- Git and Computer Science Fundamentals
-
-**Web Development**
-
-- React, Next.js, Tailwind CSS, Vite
-- HTML, CSS, TypeScript
-
-**Backend & Databases**
-
-- Node.js, Express.js, FastAPI
-- REST APIs, SQL, PostgreSQL, Redis
-
-**AI / Machine Learning**
-
-- NumPy, Pandas, Scikit-learn
-- PyTorch, Hugging Face
-
-**DevOps & Engineering**
-
-- Linux, Bash, Docker, CI/CD
-- Clean Code, SOLID, Design Patterns
-- Unit Testing
-
-**Cybersecurity**
-
-- Networking, Cryptography
-- OWASP, HTTP/HTTPS
-
-\</details>
-
-\<details>
-\<summary>\<b>🟡 P2 — Advanced Knowledge\</b>\</summary>
-
-**Programming Languages**
-
-- C, C++, C#, Go, Java
-
-**Computer Science**
-
-- Operating Systems, Computer Architecture
-- Discrete Mathematics, Linear Algebra
-- Probability, Statistics
-- Distributed Systems, Concurrency
-
-**Web & Backend**
-
-- WebSockets, WebRTC, PWA, GraphQL
-- Django, gRPC, Microservices
-- NestJS, Spring Boot, ASP.NET Core
-
-**Databases**
-
-- MySQL, MongoDB, SQLite
-- Prisma, SQLAlchemy
-
-**AI / ML / LLM**
-
-- TensorFlow, OpenCV, Transformers
-- RAG, Embeddings, Fine-Tuning
-- LLM, NLP, Computer Vision
-
-**DevOps**
-
-- Kubernetes, AWS, Terraform
-- Nginx, GitHub Actions
-
-**Software Engineering**
-
-- Clean Architecture, DDD, TDD
-- Integration Testing, Pytest, Playwright
-
-**Cybersecurity**
-
-- Application Security, Network Security
-- Burp Suite, Wireshark, Nmap
-
-**Mobile**
-
-- Swift, Kotlin, Flutter
-
-\</details>
-
-\<details>
-\<summary>\<b>🔵 P3 — Specialization\</b>\</summary>
-
-**Programming Languages**
-
-- Swift, Kotlin, Dart, GDScript, Zig, Lua
-
-**Frontend**
-
-- Vue, Nuxt, Svelte, SvelteKit
-- Astro, Angular, Remix
-- Web Components, WebAssembly, WebGL
-
-**Backend & Architecture**
-
-- RabbitMQ, NATS
-- Event-Driven Architecture
-- CQRS, Event Sourcing
-- Serverless Architecture
-
-**Databases**
-
-- ClickHouse, Elasticsearch, Kafka
-- Neo4j, DuckDB, Cassandra
-- Qdrant, Weaviate, FAISS, Pinecone
-
-**AI / ML / LLM Engineering**
-
-- LangChain, LangGraph, LlamaIndex
-- Ollama, vLLM, ONNX Runtime
-- MLflow, LoRA, QLoRA
-- Quantization, AI Agents
-- Multi-Agent Systems, MLOps
-- Kubeflow, Ray
-
-**Mobile & Desktop**
-
-- React Native, SwiftUI
-- Jetpack Compose, Expo
-- Kotlin Multiplatform, Capacitor
-- Tauri, Electron, Qt, WinUI, WPF, Avalonia
-
-**Game Development & Graphics**
-
-- Unity, Unreal Engine, Godot
-- Blender Python API, ECS Architecture
-- Three.js, OpenGL, GLSL
-- Vulkan, CUDA, WebGPU, OpenCL
-
-**DevOps & Infrastructure**
-
-- Azure, GCP, Helm, Ansible
-- Prometheus, Grafana, ArgoCD
-- OpenTelemetry, Loki, Vault, Traefik
-
-**Cybersecurity**
-
-- Penetration Testing, Reverse Engineering
-- Ghidra, SIEM, Digital Forensics
-- Threat Modeling
-
-**Hardware & Embedded**
-
-- Arduino, ESP32, Raspberry Pi
-- Embedded Linux, FreeRTOS, Zephyr
-
-**Testing**
-
-- Jest, Vitest, Cypress
-- BDD, Chaos Engineering
-- Performance Profiling
-
-\</details>
-
-\<details>
-\<summary>\<b>⚪ P4 — Advanced & Specialized Topics\</b>\</summary>
-
-**Programming & Computer Science**
-
-- Assembly, Elixir, Clojure
-- Advanced Calculus, Information Theory
-- Category Theory, Formal Methods
-- Compiler Internals, Kernel Internals
-
-**Web & Backend**
-
-- Advanced Web Components, WebAssembly
-- Apache Pulsar, Elixir/Phoenix
-- Advanced Event Sourcing
-
-**Databases**
-
-- Milvus, Advanced Sharding
-- Advanced Replication
-
-**AI / ML**
-
-- TensorRT, llama.cpp
-- Advanced Inference Optimization
-
-**Mobile & Desktop**
-
-- .NET MAUI, NativeScript
-- GTK, FLTK, wxWidgets
-
-**Game Development & Graphics**
-
-- Custom Game Engines, Advanced ECS
-- DirectX, Metal, HLSL
-
-**DevOps**
-
-- Pulumi, Nomad
-- Advanced Cloud Infrastructure
-
-**Cybersecurity**
-
-- Binary Exploitation, Malware Analysis
-- Zero Trust, Formal Verification
-- Advanced Cryptography
-
-**Hardware**
-
-- FPGA, Verilog, VHDL
-- PCB Design, Advanced Assembly
-
-\</details>
-
----
-
-### Tech Stack — Icons
-
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,ts,html,css,rust,linux,git,docker,vscode,pytorch&theme=dark](https://skillicons.dev/icons?i=python,ts,html,css,rust,linux,git,docker,vscode,pytorch\&theme=dark)" />
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=ts,rust,html,css&theme=dark](https://skillicons.dev/icons?i=ts,rust,html,css\&theme=dark)" />
 \</p>
 
 ---
@@ -287,6 +60,19 @@ A long-term roadmap covering Computer Science, Software Engineering, AI/ML, Cybe
 
 ---
 
+### Current Focus
+
+```text
+> Machine Learning
+> Deep Learning
+> Neural Networks
+> Cybersecurity Research
+> Software Engineering
+```
+
+---
+
 \<p align="center">
-&#x20; \<i>"Learning never stops. Building never ends."\</i>
+&#x20; \<sub>Building, learning, and improving — one project at a time.\</sub>
 \</p>
+ 
