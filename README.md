@@ -1,5 +1,5 @@
- <p align="center">
-  <img src="banner.jpg" width="35%" />
+<p align="center">
+  <img src="/banner.jpg" width="35%" />
 </p>
 
 <h1 align="center">Hi, I'm Ephemeral.</h1>
@@ -9,7 +9,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/GitHub-EphemeralOWO-181818?style=flat-square&logo=github&logoColor=white" />
+  <a href="https://github.com/EphemeralOWO">
+    <img src="https://img.shields.io/badge/GitHub-EphemeralOWO-181818?style=flat-square&logo=github&logoColor=white" />
+  </a>
   <img src="https://img.shields.io/badge/Focus-Machine%20Learning-181818?style=flat-square&logo=python&logoColor=3776AB" />
   <img src="https://img.shields.io/badge/Field-Cybersecurity-181818?style=flat-square&logo=kalilinux&logoColor=white" />
 </p>
@@ -18,29 +20,36 @@
 
 ### About Me
 
-I'm a self-taught engineer interested in Machine Learning, Cybersecurity, and Software Engineering.
+I'm a self-taught engineer passionate about Machine Learning, Cybersecurity, and Software Engineering.
 
-I enjoy building projects, exploring new technologies, and understanding how things work under the hood.
+I enjoy building things, experimenting with new technologies, and understanding how systems work under the hood.
 
 - Focused on Machine Learning and Deep Learning.
 - Exploring Neural Networks and Artificial Intelligence.
 - Interested in Cybersecurity and Security Research.
-- Learning by building and experimenting.
+- Learning through practical projects and experimentation.
+- Always curious about new technologies.
 
 ---
 
 ### Tech Stack
 
-**Main Stack**
+**Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,pytorch,linux,git,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python&theme=dark" />
 </p>
 
 **Currently Learning**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,rust,html,css&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=ts,html,css,rust&theme=dark" />
+</p>
+
+**Tools & Technologies**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,vscode,linux,git&theme=dark" />
 </p>
 
 ---
@@ -71,11 +80,7 @@ I enjoy building projects, exploring new technologies, and understanding how thi
 ```text
 > Machine Learning
 > Deep Learning
-> Neural Networks
-> Cybersecurity Research
+> Cybersecurity
 > Software Engineering
+> Exploring new technologies
 ```
-
-<p align="center">
-  <sub>Building, learning, and improving — one project at a time.</sub>
-</p>
