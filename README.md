@@ -74,5 +74,6 @@
 ---
 
 <p align="center">
-  <i>Always learning. Always building. 🚀</i>
+  <i>🇷🇺 
+  </i>
 </p>
